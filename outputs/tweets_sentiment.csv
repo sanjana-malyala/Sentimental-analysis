@@ -1,0 +1,26 @@
+tweet,cleaned_tweet,polarity,sentiment
+I love using Uber for daily rides,love using uber daily rides,0.25,Positive
+Uber drivers are very polite and helpful,uber drivers polite helpful,0.0,Neutral
+The Uber app interface is clean and easy to use,uber app interface clean easy use,0.4,Positive
+Uber ride prices are becoming too expensive,uber ride prices becoming expensive,-0.024999999999999994,Negative
+I had a terrible experience with an Uber driver today,terrible experience uber driver today,-1.0,Negative
+Uber customer support solved my issue quickly,uber customer support solved issue quickly,0.3333333333333333,Positive
+The Uber app keeps crashing during booking,uber app keeps crashing booking,0.0,Neutral
+I am very happy with Uber ride availability,happy uber ride availability,0.8,Positive
+Uber waiting time was too long this morning,uber waiting time long morning,-0.05,Negative
+The new Uber update is amazing and useful,new uber update amazing useful,0.34545454545454546,Positive
+Uber provides fast service during peak hours,uber provides fast service peak hours,0.2,Positive
+The driver arrived late and wasted my time,driver arrived late wasted time,-0.25,Negative
+I enjoy using Uber because it is very convenient,enjoy using uber convenient,0.4,Positive
+Uber customer care did not respond properly,uber customer care respond properly,0.0,Neutral
+The ride was smooth and comfortable,ride smooth comfortable,0.4,Positive
+I hate the recent changes in the Uber app,hate recent changes uber app,-0.4,Negative
+Uber discounts are very useful for students,uber discounts useful students,0.3,Positive
+The driver was rude and behaved badly,driver rude behaved badly,-0.4999999999999999,Negative
+Uber makes traveling very easy in the city,uber makes traveling easy city,0.43333333333333335,Positive
+The app location tracking is inaccurate sometimes,app location tracking inaccurate sometimes,0.0,Neutral
+Uber payment process is simple and quick,uber payment process simple quick,0.16666666666666666,Positive
+I had an excellent experience with Uber today,excellent experience uber today,1.0,Positive
+The cab was dirty and poorly maintained,cab dirty poorly maintained,-0.5,Negative
+Uber notifications are very helpful,uber notifications helpful,0.0,Neutral
+Booking a ride through Uber is extremely easy,booking ride uber extremely easy,0.43333333333333335,Positive
