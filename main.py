@@ -1,3 +1,5 @@
+import argparse
+import os
 import re
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -9,6 +11,23 @@ from nltk.corpus import stopwords
 nltk.download('stopwords')
 
 stop_words = set(stopwords.words('english'))
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description="Analyze tweet sentiment from a CSV file.",
+    )
+    parser.add_argument(
+        "--input",
+        default="data/sample_tweets.csv",
+        help="Input CSV path with a tweet column",
+    )
+    parser.add_argument(
+        "--output",
+        default="outputs/tweets_sentiment.csv",
+        help="Output CSV path for sentiment results",
+    )
+    return parser.parse_args()
 
 # Function to clean text
 def clean_tweet(text):
@@ -49,8 +68,10 @@ def classify_sentiment(score):
         return "Neutral"
 
 
+args = parse_args()
+
 # Load tweets
-df = pd.read_csv("data/sample_tweets.csv")
+df = pd.read_csv(args.input)
 
 results = []
 
@@ -75,8 +96,12 @@ for tweet in df["tweet"]:
 result_df = pd.DataFrame(results)
 
 # Save output CSV
+output_dir = os.path.dirname(args.output)
+if output_dir:
+    os.makedirs(output_dir, exist_ok=True)
+
 result_df.to_csv(
-    "outputs/tweets_sentiment.csv",
+    args.output,
     index=False
 )
 
